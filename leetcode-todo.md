@@ -1,42 +1,4 @@
-# LeetCode To-Do — EndlessCheng Core Track
-
-## How to use this list
-
-1. **Work top to bottom.** Finish one section before starting the next; the sections are ordered so that later patterns reuse earlier ones.
-2. **Watch/read first, then solve.** For each new pattern, study the linked lesson or the first example in the topic list, then close it and solve the problems yourself.
-3. **Struggle productively, then read.** Give a problem an honest 20–30 minutes. If you are stuck, read the editorial until the key observation clicks, close it, and write the solution from scratch.
-4. **It is fine to skip and return.** If a problem still does not click, leave it unchecked and finish the rest of the section; come back in a later pass.
-5. **Mark the box only after a clean accepted solution.** Record the attempt's status and the one missing observation in [`dsa-log.md`](dsa-log.md).
-6. **Core first, stretch later.** Touch the optional stretch section only after the matching core topic feels comfortable (or during a second pass).
-
-### Reading an entry
-
-```markdown
-- [ ] [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) · Medium · `opposite two pointers` · 基础算法精讲 · 相向双指针（一）
-```
-
-Each line has: checkbox · problem number + title (linked to LeetCode) · difficulty · pattern tag · source lesson or topic-list section. All problems are free LeetCode problems; none are Premium-only.
-
-### Sources used in this file
-
-| Label | What it is | Link |
-| :--- | :--- | :--- |
-| `基础算法精讲` | EndlessCheng's 27-lesson Bilibili video series | [Playlist](https://space.bilibili.com/206214/channel/collectiondetail?sid=842776) |
-| `基础算法精讲` · 题目汇总 | Exact video → problem mapping on GitHub | [README](https://github.com/EndlessCheng/codeforces-go/blob/master/leetcode/README.md) |
-| `如何科学刷题` | His study-order guide and FAQ | [Guide](https://leetcode.cn/discuss/post/3141566/ru-he-ke-xue-shua-ti-by-endlesscheng-q3yd/) |
-| `题单 · 滑动窗口与双指针` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3578981/ti-dan-hua-dong-chuang-kou-ding-chang-bu-rzz7/) |
-| `题单 · 二分算法` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3579164/ti-dan-er-fen-suan-fa-er-fen-da-an-zui-x-3rqn/) |
-| `题单 · 单调栈` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3579480/ti-dan-dan-diao-zhan-ju-xing-xi-lie-zi-d-u4hk/) |
-| `题单 · 网格图` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3580195/fen-xiang-gun-ti-dan-wang-ge-tu-dfsbfszo-l3pa/) |
-| `题单 · 位运算` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3580371/fen-xiang-gun-ti-dan-wei-yun-suan-ji-chu-nth4/) |
-| `题单 · 图论算法` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3581143/fen-xiang-gun-ti-dan-tu-lun-suan-fa-dfsb-qyux/) |
-| `题单 · 动态规划` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3581838/fen-xiang-gun-ti-dan-dong-tai-gui-hua-ru-007o/) |
-| `题单 · 常用数据结构` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3583665/fen-xiang-gun-ti-dan-chang-yong-shu-ju-j-bvmv/) |
-| `题单 · 贪心与思维` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3091107/fen-xiang-gun-ti-dan-tan-xin-ji-ben-tan-k58yb/) |
-| `题单 · 链表、树与回溯` | LeetCode topic list | [Open](https://leetcode.cn/discuss/post/3142882/fen-xiang-gun-ti-dan-lian-biao-er-cha-sh-6srp/) |
-| `LeetCode sorting supplement` | Used only for LC 1051, 1122, 1636, because EndlessCheng has no dedicated sorting playlist | [Sorting problem list](https://leetcode.com/problem-list/sorting/) |
-
-Section labels inside `题单 · ...` (for example `§2.5 合并区间`) are subsection names inside that topic list. `基础算法精讲 · ...` labels are lesson titles; open the playlist or the 题目汇总 README to find the matching video.
+# EndlessCheng
 
 ## Roadmap
 
@@ -58,7 +20,6 @@ Section labels inside `题单 · ...` (for example `§2.5 合并区间`) are sub
 | 14 | Phase 5 · Dynamic Programming | Dynamic Programming | 24 |
 | | | **Core total** | **196** |
 
-**Difficulty mix:** core — 63 Easy, 123 Medium, 10 Hard; optional stretch — 16 Medium, 11 Hard.
 
 ---
 
