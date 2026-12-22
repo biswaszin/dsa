@@ -20,4 +20,12 @@
 ---
 
 ## 3. Raw Notes / C++ Pitfalls
-*Short reminders for bugs caught by `-fsanitize=address,undefined` or `-Wall`.*
+
+The usage of
+```C++
+for (int element: v){
+  cout << element; 
+}
+```
+is pretty cool where v is the vector and element is basically all the elements from the vector itself.
+simple traversal.
