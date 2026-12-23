@@ -29,7 +29,7 @@
 
 **Study:** [题单 · 常用数据结构](https://leetcode.cn/discuss/post/3583665/fen-xiang-gun-ti-dan-chang-yong-shu-ju-j-bvmv/) · [题单 · 滑动窗口与双指针](https://leetcode.cn/discuss/post/3578981/ti-dan-hua-dong-chuang-kou-ding-chang-bu-rzz7/)
 
-- [ ] [1. Two Sum](https://leetcode.com/problems/two-sum/) · Easy · `hash map · enumerate right, keep left` · 题单 · 常用数据结构 §0.1.1 基础
+- [x] [1. Two Sum](https://leetcode.com/problems/two-sum/) · Easy · `hash map · enumerate right, keep left` · 题单 · 常用数据结构 §0.1.1 基础
 - [ ] [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · Easy · `one pass · running minimum` · 题单 · 常用数据结构 §0.1.1 基础
 - [ ] [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) · Easy · `frequency map` · 题单 · 常用数据结构 §0.1.1 基础
 - [ ] [2441. Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) · Easy · `hash set` · 题单 · 常用数据结构 §0.1.1 基础
