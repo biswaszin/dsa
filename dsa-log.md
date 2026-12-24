@@ -12,14 +12,12 @@
 
 | Date | ID & Title | Source | Status | Time | 1-Line Missing Observation |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| 2026-12-21 | `LC 0026` Remove Duplicates | LeetCode | `🟢` | 12m | |
-| 2026-12-21 | `LC 0027` Remove Element | LeetCode | `🟢` | 08m | |
-| 2026-12-21 | `LC 0189` Rotate Array | LeetCode | `🔴` | 30m | |
+| 2026-12-21 | `LC 0001` Two Sums | LeetCode | `🟢` | 20m | we're storing the index in pair and value itself in key |
 
 
 ---
 
-## 3. Raw Notes / C++ Pitfalls
+## 2. Raw Notes / C++ Pitfalls
 
 The usage of
 ```C++
@@ -41,7 +39,7 @@ set is a collection of unique elements has three primary methods
 - one to remove an element
 - one to check whether an element is present
 
-map, key and value pair (like dic in python)
+map, key and value pair (like dictionary in python)
 - one to add a specified key-value pairing
 - one to remove a key-value pairing
 - one to retrieve he value for a given key

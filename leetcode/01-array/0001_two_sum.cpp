@@ -6,11 +6,10 @@ class Solution{
       for (int i = 0; i < nums.size(); i++){
         int comp = target - nums[i];
 
-        auto it = table.find(comp);
-        if ( it != table.end()){
+        auto it = table.find(comp); // iterator
+        if (it != table.end()){
           return {it->second, i};
         }
-
         table[nums[i]] = i;
       }
       return {};
