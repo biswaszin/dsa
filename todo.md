@@ -8,3 +8,8 @@
 - [x] map
 - [ ] unordered_set
 - [x] set
+
+#### 2026-12-25
+- [ ] learn more about binary search later
+- [ ] make your own template for binary search
+
